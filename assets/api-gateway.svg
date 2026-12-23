@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="apig" x1="8" y1="6" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DB6FF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#apig)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 6.5 37.5 14v20L24 41.5 10.5 34V14L24 6.5Z"/>
+    <path d="M17 24h13"/>
+    <path d="M26 19.5 30.5 24 26 28.5"/>
+    <path d="M17 17.5v13" opacity=".55"/>
+  </g>
+</svg>
